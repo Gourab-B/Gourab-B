@@ -13,7 +13,7 @@
 ## 🔗 Connect
 <p>
   <a href="https://github.com/gourab-b"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/your-handle/"><img src="https://www.linkedin.com/in/gourab-bhaumik-a262b1386"/></a>
+  <a href="https://www.linkedin.com/in/gourab-bhaumik-a262b1386"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 ## 🛠️ Tech Stack
