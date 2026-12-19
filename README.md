@@ -1,115 +1,24 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · gourab-b</sub></p>
-<h1>Gourab Bhaumik</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Just a cs student trying to survive in the AI era</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Kolkata</sub></p>
-<p><a href="https://github.com/gourab-b">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/260082284?u=2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4&amp;v=4" width="180" alt="Gourab Bhaumik GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · Makefile · HTML</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 3 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>18 contributions · 6 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Just a cs student trying to survive in the AI era</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>18</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<h1 align="center">Hi, I'm Gourab Bhaumik 👋</h1>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=gourab-b"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Gourab Bhaumik GitHub proof metrics" />
-</picture></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi!+I'm+gourab-b+%F0%9F%91%8B" alt="Typing animation" />
 </p>
 
-<h2>Selected work</h2>
+## 👷 About Me
+- 🎓 <em>✏️ CSE sophomore at NSEC, kolkata.</em>
+- 🏗️ <em>✏️ An open source enthusiast</em>
+- 💻 <em>✏️ Making programs run faster and smoother</em>
+- 🎯 <em>✏️ Open to contribute and learn</em>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&repos=gourab-b%2Fstegvault%2Cgourab-b%2FGourab-B%2Cgourab-b%2Fmonte-carlo-risk-platform%2Cgourab-b%2FWeb1_test&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&repos=gourab-b%2Fstegvault%2Cgourab-b%2FGourab-B%2Cgourab-b%2Fmonte-carlo-risk-platform%2Cgourab-b%2FWeb1_test&v=recruiter-projects-1&mode=dark" width="100%" alt="Gourab Bhaumik selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Gourab-B/stegvault">stegvault</a></h3>
-<p>AES-256-GCM encrypted text inside lossless PNG images using RGB 1-bit LSB steganography</p>
-<p><sub>JavaScript · ⭐ 3 · 🍴 0</sub></p>
-<p><a href="https://github.com/Gourab-B/stegvault">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Gourab-B/Gourab-B">Gourab-B</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Gourab-B/monte-carlo-risk-platform">monte-carlo-risk-platform</a></h3><p>Parallelized Monte Carlo Portfolio Risk Platform — FastAPI + Numba + Plotly</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Gourab-B/Web1_test">Web1_test</a></h3><p>just testing a website</p><p><sub>Open source · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Gourab Bhaumik technology stack" />
-</picture>
+## 🔗 Connect
+<p>
+  <a href="https://github.com/gourab-b"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/your-handle/"><img src="https://www.linkedin.com/in/gourab-bhaumik-a262b1386"/></a>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>91% of public code</sub></td>
-<td width="20%" align="center"><strong>Makefile</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>Dart</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=gourab-b&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F260082284%3Fu%3D2cf33a067b7ef9646fc3a8283c7d525d31e4d5a4%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Gourab Bhaumik contribution activity" />
-</picture>
+## 🛠️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=py,c,arduino,github,git,vscode" />
 </p>
 
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/gourab-b">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Gourab Bhaumik · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gourab-b">GitSkins</a></sub></p>
+<p align="center"><sub>Gourab Bhaumik</sub></p>
