@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Gourab Bhaumik 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi!+I'm+gourab-b+%F0%9F%91%8B" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi!+I'm+Gourab-B+%F0%9F%91%8B" alt="Typing animation" />
 </p>
 
 ## 👷 About Me
